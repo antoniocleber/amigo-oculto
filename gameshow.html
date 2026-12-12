@@ -18,9 +18,8 @@
       min-height: 100vh;
       font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background:
-        radial-gradient(circle at 12% 10%, rgba(212, 168, 67, 0.20), transparent 40%),
-        radial-gradient(circle at 88% 85%, rgba(169, 37, 45, 0.30), transparent 48%),
-        linear-gradient(155deg, #10251C 0%, #172B22 48%, #5D1219 100%);
+        linear-gradient(180deg, rgba(10, 22, 17, 0.56) 0%, rgba(16, 26, 20, 0.42) 48%, rgba(28, 12, 14, 0.62) 100%),
+        url('./wallpaper-gameshow.jpg') center center / cover no-repeat fixed;
       color: #FFFDF8;
       overflow-x: hidden;
     }
@@ -679,7 +678,7 @@
 
       if (state.screen === "home") {
         stage.innerHTML = `
-          <div class="stage-enter grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="stage-enter grid grid-cols-1 lg:grid-cols-12 gap-6 items-center rounded-3xl p-5 sm:p-8 bg-[#0B1B14]/72 backdrop-blur-md border border-[#E8C15A]/45 shadow-2xl">
             <div class="lg:col-span-7 space-y-5">
               <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#8B1E24] border border-[#E8C15A]/50 text-xs font-extrabold tracking-widest text-[#F6E4A4] uppercase shadow">
                 ✦ Natal &amp; Fim de Ano 2026 ✦
